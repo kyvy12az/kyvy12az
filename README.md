@@ -29,7 +29,7 @@ I'm a bilingual Vietnamese–Japanese IT student at **VKU, University of Danang*
 
 | Project | What to explore |
 | :--- | :--- |
-| **[Việt Nhiên Tea](https://vietnihontea.kyvydev.id.vn/)** | Live website for a tea brand |
+| **[VietNihon Tea](https://vietnihontea.kyvydev.id.vn/)** | Live website for a tea brand |
 | **[Messenger Spring Boot](https://messenger-springboot.kyvydev.software/)** | Live messenger project built around Spring Boot |
 | **[My portfolio](https://kyvydev-portfolio.netlify.app/)** | More about me and my work |
 
@@ -50,7 +50,11 @@ I'm a bilingual Vietnamese–Japanese IT student at **VKU, University of Danang*
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+
+**Database**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **AI & Automation**
 
@@ -61,6 +65,12 @@ I'm a bilingual Vietnamese–Japanese IT student at **VKU, University of Danang*
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
 ![smolagents](https://img.shields.io/badge/smolagents-FF9D00?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+
+**Vector Database**
+
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ## 📈 GitHub activity
 
