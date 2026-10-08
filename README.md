@@ -1,83 +1,85 @@
-![Banner](./assets/images/header-2.png)
-<h1 align="center">Hi 👋, I'm Nguyễn Kỳ Vỹ</h1>
-<h3 align="center">aka kyvy12az • A passionate Dev from Vietnam 🇻🇳</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kyvy12az&label=Profile%20views&color=blue&style=flat-square" alt="kyvy12az" />
-</p>
+![Nguyễn Kỳ Vỹ — Full Stack Developer & AI Builder](./assets/images/header-2.png)
 
----
+# Hi, I'm Nguyễn Kỳ Vỹ 👋
 
-### 🔥 About Me
+### Full Stack Developer · AI Builder · From Vietnam 🇻🇳
 
-- 🔭 I’m currently working on improving my full-stack skills  
-- 🌱 Currently exploring: **TypeScript**, **React**, **C++**, and **Java**  
-- ⚽ Hobbies: Coding 💻, Playing Football ⚽, and Watching Movies 🎬  
-- 📫 Reach me via: **nguyenkyvy112az@gmail.com**  
-- 💡 Fun fact: _"I debug best after midnight."_ 🌙
+I build web and mobile products, then bring AI into the experience where it makes a real difference.
+
+[![Portfolio](https://img.shields.io/badge/Explore%20my%20portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://kyvydev-portfolio.netlify.app/)
+[![Email](https://img.shields.io/badge/Let's%20connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nguyenkyvy112az@gmail.com)
+[![Profile views](https://komarev.com/ghpvc/?username=kyvy12az&label=Profile%20views&color=7C3AED&style=for-the-badge)](https://github.com/kyvy12az)
+
+</div>
 
 ---
 
-### 🛠️ Languages and Tools
+## ✦ About me
 
-#### 🧠 Languages & Frameworks
+I'm a bilingual Vietnamese–Japanese IT student at **VKU, University of Danang**, interested in **full stack development and applied AI**. I enjoy turning ideas into working products, from the interface and APIs to intelligent workflows.
+
+- 🔭 Building with **React, React Native, TypeScript, Node.js, PHP, Java and Spring Boot**
+- 🧠 Exploring **computer vision, NLP, Agentic RAG and AI agents**
+- 🌏 Based in Vietnam; interested in software opportunities in Japan
+- ⚽ Outside coding: football and movies
+
+## 🚀 Featured work
+
+| Project | What to explore |
+| :--- | :--- |
+| **[Việt Nhiên Tea](https://vietnihontea.kyvydev.id.vn/)** | Live website for a tea brand |
+| **[Messenger Spring Boot](https://messenger-springboot.kyvydev.software/)** | Live messenger project built around Spring Boot |
+| **[My portfolio](https://kyvydev-portfolio.netlify.app/)** | More about me and my work |
+
+> Want to see the code? Browse my [repositories](https://github.com/kyvy12az?tab=repositories) or reach out by email.
+
+## 🧰 My toolkit
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-#### 🗄️ Database
+**AI & Automation**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-4F46E5?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge)
+![Agentic RAG](https://img.shields.io/badge/Agentic_RAG-9333EA?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![smolagents](https://img.shields.io/badge/smolagents-FF9D00?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
-#### 🎨 Frontend & Styling
+## 📈 GitHub activity
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kyvy12az&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics for kyvy12az" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyvy12az&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public GitHub repositories" />
+</div>
 
-#### ⚙️ Tools
+<sub>These cards are generated by a third-party service and may occasionally be unavailable.</sub>
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## 🤝 Connect
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kyvy12az&show_icons=true&theme=radical" alt="stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kyvy12az&theme=radical" alt="streak" />
-</p>
-
----
-
-### 🌐 Connect with me
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/kyvy.nguyen.2k6)  
-[![TikTok](https://img.shields.io/badge/TikTok-black?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@valt_1902)  
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nguyenkyvy112az@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/kyvy.nguyen.2k6)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/valt_1902)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@valt_1902)
 
----
+<div align="center">
 
-### ✨ Random Dev Quote
+**Thanks for stopping by!** ✨
 
-> “Any fool can write code that a computer can understand. Good programmers write code that humans can understand.” – Martin Fowler
-
----
-
-### 🚀 Fun Projects Coming Soon
-
-- 💡 Portfolio Website with React + TypeScript  
-- 📱 Simple Social Media Clone  
-- 🔐 Login System using PHP & MySQL  
-
----
-
-⭐️ **Thanks for visiting my GitHub! Have a great day!** 😊
+</div>
