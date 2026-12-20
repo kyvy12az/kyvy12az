@@ -15,7 +15,8 @@ const days=range(365).map(i=>({date:new Date(Date.UTC(2025,0,i+1)).toISOString()
 const d=sample?{commits:320,prs:42,issues:19,stars:26,repos:14,followers:36,
   languages:{TypeScript:41,Java:24,Kotlin:16,Python:11,PHP:8},
   calendar:{weeks:[{contributionDays:days}],totalContributions:days.reduce((s,a)=>s+a.contributionCount,0)}}:cached
-const photo=await sharp(c.photo).rotate().extract(c.crop).resize(40,40).greyscale().raw().toBuffer()
+const grid=64, step=360/grid
+const photo=await sharp(c.photo).rotate().extract(c.crop).resize(grid,grid).greyscale().raw().toBuffer()
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const hash=s=>createHash('sha1').update(s).digest('hex').slice(0,7)
 const logos=new Map(Object.values(icons).map(i=>[i.title.toLowerCase(),i.path]))
@@ -64,24 +65,26 @@ g.flip{animation-name:flip}g.drop{animation-name:drop}g.glow{animation-name:glow
     if(!dark)rows.push({id,width:w===1280?100:w===630?49:23,alt,url})
     body=chars=''
   }
-  // Portrait silhouette in cell coordinates for the supplied crop.
-  const outline=[[0,15,22],[3,9,28],[8,6,33],[14,5,34],[22,7,32],[27,7,31],[31,9,28],[36,12,25],[39,15,23]]
-  const shades=dark?['ff8586','ff5a5e','f33c42','e1141a','b71016','841014','500f11']:['77090e','9a0b10','c61117','e1141a','ed625c','f59489','f7c6bf']
+  // Map the original 0..39 silhouette and ripple timing onto the finer grid.
+  const outline=[[0,16,21],[2,11,26],[6,6,32],[10,4,35],[15,5,35],[21,6,33],[24,6,32],[29,7,30],[34,9,26],[37,12,24],[39,15,21]]
+  const shades=dark?['540f15','85151b','bd2229','f14b50','ff8883','ffb6aa','ffe1d4']:['77090e','9a0b10','c61117','e1141a','ed625c','f59489','f7c6bf']
   photo.forEach((v,i)=>{
-    const x=i%40
-    const row=Math.floor(i/40),j=outline.findIndex(a=>a[0]>=row),a=outline[Math.max(0,j-1)],b=outline[j]
+    const col=i%grid, line=Math.floor(i/grid)
+    const x=col*39/(grid-1),row=line*39/(grid-1)
+    const j=outline.findIndex(a=>a[0]>=row),a=outline[Math.max(0,j-1)],b=outline[j]
     const edge=k=>a[k]+(b[k]-a[k])*(row-a[0])/(b[0]-a[0]||1)
-    body+=sq(42+x*9,31+row*9,7.6,x<edge(1)||x>edge(2)?q[0]:'#'+shades[Math.min(6,Math.floor(v/34))],x*14+row*12)
+    body+=sq(42+col*step,31+line*step,step-0.625,x<edge(1)||x>edge(2)?q[0]:'#'+shades[Math.min(6,Math.floor(v/34))],x*14+row*12)
   })
   let offset=0
+  const topPadding=/\p{M}/u.test(c.name.normalize('NFD'))?0:1
   const lit=new Set()
   for(const ch of c.name){
     const [base,mark]=ch.normalize('NFD')
     if(ch===' '){offset+=2;continue}
-    const bits=glyphs[base.charCodeAt(0)-65]
+    const bits=base==='6'?'egguhhe':glyphs[base.charCodeAt(0)-65]
     if(!bits) throw Error('Use Latin letters for the pixel name')
     ;[mark==='̀'?8:mark==='̃'?10:mark?4:0,mark==='̃'?5:mark?4:0,...[...bits].map(n=>parseInt(n,32))].forEach((mask,y)=>{
-      for(let x=0;x<5;x++) if(mask&(16>>x))lit.add((offset+x)+','+y)
+      for(let x=0;x<5;x++) if(mask&(16>>x))lit.add((offset+x)+','+(y-topPadding))
     })
     offset+=6
   }
