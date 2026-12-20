@@ -1,0 +1,28 @@
+{
+  "username": "kyvy12az",
+  "name": "KỲ VỸ",
+  "photo": "avatar.jpg",
+  "crop": {"left": 29, "top": 53, "width": 416, "height": 416},
+  "role": "Full Stack Developer & AI Builder",
+  "location": "Quảng Trị, Việt Nam",
+  "about": [
+    ["Build a GitHub profile from animated SVG cards", "today"],
+    ["Explore AI agents and retrieval with RAG", "this week"],
+    ["Release notes pending", "last month"],
+    ["Start my coding journey", "2024"]
+  ],
+  "stack": ["TypeScript","React","React Native","Node.js","PHP","Java","Spring Boot","Kotlin","Python","Git","Docker","Supabase","Qdrant","n8n","PostgreSQL","GitHub"],
+  "projects": [
+    {"name":"GREEN-TEA-FE","url":"https://github.com/kyvy12az/GREEN-TEA-FE","description":"A storefront for exploring Vietnamese tea.","language":"TypeScript","tags":["frontend","tea"]},
+    {"name":"RMI-Banking","url":"https://github.com/kyvy12az/RMI-Banking","description":"A distributed banking application built with Java RMI.","language":"Java","tags":["RMI","banking"]},
+    {"name":"DaNang-Recycle-Hub","url":"https://github.com/kyvy12az/DaNang-Recycle-Hub","description":"A hub for recycling in Da Nang.","language":"TypeScript","tags":["recycling","Da Nang"]},
+    {"name":"QuanLyNhanSu","url":"https://github.com/kyvy12az/QuanLyNhanSu","description":"A Kotlin application for managing personnel.","language":"Kotlin","tags":["HR","management"]}
+  ],
+  "links": {
+    "Instagram":"https://www.instagram.com/valt_1902",
+    "GitHub":"https://github.com/kyvy12az",
+    "LinkedIn":"",
+    "Facebook":"https://www.facebook.com/kyvy.nguyen.2k6",
+    "Email":"mailto:nguyenkyvy112az@gmail.com"
+  }
+}
